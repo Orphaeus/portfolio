@@ -1,9 +1,9 @@
-title: Musical Computing Portfolio
+title: Ben Pickard | Musical Computing Portfolio
 author: Ben Pickard
 url: https://orphaeus.github.io # root address of the site
 baseurl: "/portfolio"
 description: > # description of the site (multiple lines allowed)
-  Moonwalk is a fast and elegant Jekyll theme with a clean dark mode. It comes with horizontal list (for navbar and footer), card list (for portfolio), and a generic vertical list. It is very easy to modify in case you want to build over it - please see _layouts/home.html to do that.
+  Welcome to my portfolio! Here you will find various materials related to my explorations of computer music, the centerpiece of which is currently my musical automata engine.
 
 permalink: /:slug
 
@@ -32,7 +32,7 @@ theme_config:
   show_link_previews: true # show preview cards when hovering internal post links
   # options for "home" page
   home:
-    title_projects: Portfolio
+    title_projects:
     title_misc_list: Details
     title_blog: Blog
     title_old_projects: Old Projects
