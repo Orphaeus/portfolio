@@ -183,7 +183,7 @@ html[data-theme="light"] { @include light-appearance; }
 @media (prefers-color-scheme: light) {
   body[data-theme="auto"] { @include light-appearance; }
 }
-  
+
 // -------------------------------------------- //
 
 html, body {
@@ -293,9 +293,7 @@ mark {
   gap: 0.4em;
   .tag { margin-right: 0; }
 }
-.post-meta .soopr-btn {
-  margin-top: 1rem;
-}
+
 
 // -------------- DROP CAP (opt-in via dropcap: true) -------------- //
 .has-dropcap > p:first-of-type::first-letter {
