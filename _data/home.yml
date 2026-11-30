@@ -1,12 +1,12 @@
 navbar_entries:
   - title: Home
-    url: /home
+    url: /portfolio/home
 
   - title: About Me
-    url: /about
+    url: /portfolio/about
 
   - title: Musical Automata Engine
-    url: /musical-automata/overview
+    url: /portfolio/musical-automata/overview
 
 project_entries:
   - title: Musical Automata Engine
