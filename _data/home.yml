@@ -1,6 +1,6 @@
 navbar_entries:
   - title: Home
-    url: /portfolio/home
+    url: /portfolio/index
 
   - title: About Me
     url: /portfolio/about
