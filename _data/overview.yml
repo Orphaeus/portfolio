@@ -1,0 +1,16 @@
+cards:
+  - title: Guided tour
+    url: /portfolio/musical-automata/guide
+    desc: Read a tour of everything the engine has to offer
+
+  - title: Play now
+    url: /portfolio/musical-automata
+    desc: Give the engine a spin right in your browser!
+
+  - title: Download
+    url: https://github.com/Orphaeus/musical-automata/tree/main/exe
+    desc: Get a desktop build for the best experience
+
+  - title: See the code
+    url: https://github.com/Orphaeus/musical-automata
+    desc: Browse the GitHub repository
