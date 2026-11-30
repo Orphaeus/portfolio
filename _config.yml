@@ -1,9 +1,10 @@
-title: Ben Pickard | Musical Computing Portfolio
+title: Ben Pickard • Musical Computing Portfolio
 author: Ben Pickard
 url: https://orphaeus.github.io # root address of the site
 baseurl: /portfolio
 description: > # description of the site (multiple lines allowed)
-  Welcome to my portfolio! Here you will find various materials related to my explorations of computer music, the centerpiece of which is currently my musical automata engine.
+  A collection of materials relating to Ben Pickard's work in musical computing thus far.
+
 
 permalink: /:slug
 
@@ -38,6 +39,10 @@ theme_config:
     title_old_projects: Old Projects
 
 highlighter: rouge
+
+# Might need this to make links open in new tabs on GHP?
+#kramdown:
+#  input: Kramdown
 
 sass:
   style: compressed

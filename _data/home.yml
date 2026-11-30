@@ -10,11 +10,11 @@ navbar_entries:
 
 project_entries:
   - title: Musical Automata Engine
-    url: musical-automata
+    url: /portfolio/musical-automata
     desc: Get hands-on and play in the sandbox.
 
   - title: Automata Engine Guide
-    url: asdf
+    url: /portfolio/musical-automata/guide
     desc: Read a guided tour of everything the engine has to offer.
 
   - title: CV?
