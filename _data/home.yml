@@ -1,9 +1,12 @@
 navbar_entries:
+  - title: Home
+    url: /home
+
   - title: About Me
-    url: about
+    url: /about
 
   - title: Musical Automata Engine
-    url: musical-automata
+    url: /musical-automata/overview
 
 project_entries:
   - title: Musical Automata Engine
@@ -31,9 +34,6 @@ old_project_entries:
 footer_entries:
   - title: github
     url: https://github.com/orphaeus
-
-  - title: feed
-    url: feed.xml
 
 misc_entries:
   - title: this is an example vertical list
