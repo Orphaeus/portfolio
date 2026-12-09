@@ -5,26 +5,34 @@ navbar_entries:
   - title: About Me
     url: /portfolio/about
 
+  - title: CV
+    url: /portfolio/assets/CV.pdf
+
   - title: Musical Automata Engine
     url: /portfolio/musical-automata/overview
+
+  - title: Learnings
+    url: /portfolio/learnings
+
 
 project_entries:
   - title: Musical Automata Engine
     url: /portfolio/musical-automata
-    desc: Get hands-on and play in the sandbox.
+    desc: Get hands-on and play in the sandbox
 
   - title: Automata Engine Guide
     url: /portfolio/musical-automata/guide
-    desc: Read a guided tour of everything the engine has to offer.
+    desc: Read a guided tour of everything the engine has to offer
 
-  - title: CV?
-    url: asdf
-    desc: Probably not a bad idea to put the CV here
+  - title: Projects and Learnings
+    url: /portfolio/pages/learnings
+    desc: See a list of everything I've learned while working on various projects over the years
+    highlight:
 
-  - title: Something else probably
-    url: asdf
-    desc: This project uses highlight markup, configured in _data/home.yml
-    highlight: WIP
+  - title: Curriculum Vitae
+    url: /portfolio/assets/CV.pdf
+    desc: View my CV
+
 
 old_project_entries:
   - title: Example
