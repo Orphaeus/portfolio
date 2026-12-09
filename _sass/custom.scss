@@ -1,13 +1,69 @@
 :root {
-	--font-sans: "Ubuntu Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-sans: "Ubuntu Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
+h1 {
+  font-size: clamp(1.85rem, 1.5rem + 1.6vw, 2.4rem);
+  letter-spacing: 0.15em;
+  font-weight: 700;
+  line-height: 1.15;
+}
+h2 {
+  font-size: clamp(1.75rem, 1.2rem + 1vw, 1.75rem);
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  line-height: 1.2;
+}
+h3 { font-size: clamp(1.1rem, 1rem + 0.4vw, 1.25rem); letter-spacing: -0.01em; font-weight: 600; }
+h2, h3, h4, h5 { margin-top: 1.6em; }
+
 .img-inline {
-	float: left;
+  float: left;
 }
 
 .w {
   max-width: 780px;
   margin: 0 auto;
   padding: 0.75em;
+}
+
+// Bordered masthead treatment for the site header (home.html, blog.html)
+header {
+  padding: 1em 0 0 0;
+  margin-bottom: 0em;
+  border-top: 2px solid var(--links);
+  border-bottom: 0px solid var(--border-subtle);
+}
+
+.site-title {
+  font-weight: 150;
+}
+
+.page-title {
+  font-weight: 400;
+  padding-bottom: 1em;
+}
+
+
+@mixin dark-appearance {
+  html, body  {
+	--headings: #ffffff;
+	--links: #4493f8;
+	--highlight: #e3b341;
+	--bg: #0d1117;
+	--bg-secondary: #21262d;
+	--bg-subtle: #161b22;
+	--text: #ffffff;
+	--text-secondary: #c0d5f0;
+	--code-text: #d2a8ff;
+	--share-text: #9198a1;
+	--border: rgba(240, 246, 252, 0.1);
+	--border-subtle: rgba(240, 246, 252, 0.06);
+  };
+}
+
+html[data-theme="dark"] { @include dark-appearance; }
+
+@media (prefers-color-scheme: dark) {
+  body[data-theme="auto"] { @include dark-appearance; }
 }
