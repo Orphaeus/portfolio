@@ -6,7 +6,7 @@ navbar_entries:
     url: /portfolio/about
 
   - title: CV
-    url: /portfolio/assets/CV.pdf
+    url: /portfolio/assets/CV-public.pdf
 
   - title: Musical Automata Engine
     url: /portfolio/musical-automata/overview
@@ -30,7 +30,7 @@ project_entries:
     highlight:
 
   - title: Curriculum Vitae
-    url: /portfolio/assets/CV.pdf
+    url: /portfolio/assets/CV-public.pdf
     desc: View my CV
 
 
