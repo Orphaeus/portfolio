@@ -5,14 +5,14 @@ navbar_entries:
   - title: About Me
     url: /portfolio/about
 
-  - title: CV
-    url: /portfolio/assets/CV-public.pdf
-
   - title: Musical Automata Engine
     url: /portfolio/musical-automata/overview
 
   - title: Learnings
     url: /portfolio/learnings
+
+  - title: Contact
+    url: /portfolio/contact
 
 
 project_entries:
@@ -26,7 +26,7 @@ project_entries:
 
   - title: Projects and Learnings
     url: /portfolio/pages/learnings
-    desc: See a list of everything I've learned while working on various projects over the years
+    desc: See a list of things I've learned while working on various projects over the years
     highlight:
 
   - title: Curriculum Vitae
