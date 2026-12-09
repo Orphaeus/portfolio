@@ -4,7 +4,10 @@
 
     <header>
    	    <div class="w">
-        	<h1>{{ site.title }}</h1>
+        	<h1>
+         	Ben Pickard<br/>
+          	<div class="site-title">Musical Computing Portfolio</div>
+         	</h1>
 
 			{% if site.theme_config.show_navbar == true %}
 			    {% include horizontal_list.html collection=site.data.home.navbar_entries %}
@@ -20,6 +23,9 @@
 	<body>
 		<main class="page-content" aria-label="Content">
 		    <div class="w">
+			{%- if page.title -%}
+				<h2 class="page-title">{{ page.title }}</h2>
+			{%- endif -%}
 		    {{ content }}
 
 		    <div class="credits">
@@ -38,19 +44,19 @@
 		    {% include github_alerts.html %}
 		{%- endif -%}
 
-		{%- if site.theme_config.show_code_copy and page.layout == "post" -%}
+		{%- if site.theme_config.show_code_copy -%}
 		    {% include code_copy.html %}
 		{%- endif -%}
 
-		{%- if site.theme_config.show_footnote_tooltips and page.layout == "post" -%}
+		{%- if site.theme_config.show_footnote_tooltips -%}
 		    {% include footnotes.html %}
 		{%- endif -%}
 
-		{%- if site.theme_config.show_link_previews and page.layout == "post" -%}
+		{%- if site.theme_config.show_link_previews -%}
 		    {% include link_preview.html %}
 		{%- endif -%}
 
-		{%- if site.theme_config.show_back_to_top and page.layout == "post" -%}
+		{%- if site.theme_config.show_back_to_top -%}
 		    {% include back_to_top.html %}
 		{%- endif -%}
 	</body>
