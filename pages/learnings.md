@@ -1,6 +1,6 @@
 ---
 layout: default
+title: Learnings
 permalink: /learnings
 ---
-
-Test
+Under construction

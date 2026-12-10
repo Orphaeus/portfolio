@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page-with-toc
+title: Musical Automata Engine Guided Tour
 ---
-
-Guide goes here
+Under construction
