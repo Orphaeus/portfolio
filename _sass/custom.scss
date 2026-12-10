@@ -44,6 +44,20 @@ header {
   padding-bottom: 1em;
 }
 
+.credits {
+  font-size: 0.8em;
+  color: var(--text);
+  margin: 4em auto auto auto;
+  text-align: center;
+  a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+  }
+  a:hover {
+    color: var(--links);
+  }
+}
 
 @mixin dark-appearance {
   html, body  {
