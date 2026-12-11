@@ -26,6 +26,11 @@ By right-clicking anywhere in the automaton, you can open a context menu that ca
 #### Edit Graph
 This opens the graph editing menu which exposes many of the settings that control generation for the automaton, specifically at the graph level.
 
+Under construction
+
+#### Edit Layer
+Under construction
+
 ---
 ## Background
 This project was inspired by three main things:

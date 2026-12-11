@@ -35,12 +35,14 @@ I play a lot of D&D, and I much prefer electronic character sheets to paper ones
 - Various other elements of complex data structures
 - Large-scale string cleaning and formatting
 - GDScript formatting strings
+
 #### Interface
 - Combination pan + zoom multi-touch gestures (some fun math in this one)
 - Using multiple 2D worlds and `SubViewport`s to draw tabbed pages of canvases/notes
 - Efficient pen drawing in Godot (heavily studied  Marcus Brummer's [Lorien](https://github.com/mbrlabs/Lorien){:target="_blank"} to understand this)
 - Fine manipulation of Godot `Control`s to create draggable and resizable data modules for customization of character sheets
 - Detailed modular GUI component scene design
+
 #### Other
 - When to extend (inherit from) `Object` vs `RefCounted` vs other primitive Godot classes
 - Godot `@tool` scripts, `EditorScript` class
