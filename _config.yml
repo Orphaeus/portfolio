@@ -54,7 +54,7 @@ plugins:
   - jekyll-markdown-output
 
 # Custom headers for Godot (only works locally, GH requires coi-serviceworker.js)
-webrick:
-  headers:
-    Cross-Origin-Opener-Policy: same-origin
-    Cross-Origin-Embedder-Policy: require-corp
+#webrick:
+#  headers:
+#    Cross-Origin-Opener-Policy: same-origin
+#    Cross-Origin-Embedder-Policy: require-corp
