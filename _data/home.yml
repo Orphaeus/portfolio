@@ -25,7 +25,7 @@ project_entries:
     desc: Read a guided tour of everything the engine has to offer
 
   - title: Projects and Learnings
-    url: /portfolio/pages/learnings
+    url: /portfolio/learnings
     desc: See a list of things I've learned while working on various projects over the years
     highlight:
 
