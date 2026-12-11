@@ -13,7 +13,10 @@ h2 {
   font-weight: 600;
   line-height: 1.2;
 }
-h3 { font-size: clamp(1.1rem, 1rem + 0.4vw, 1.25rem); font-weight: 600; }
+h3 { font-size: clamp(1.4rem, 1rem + 0.4vw, 1.4rem); font-weight: 600; }
+h4 { font-size: clamp(1.25rem, 1rem + 0.4vw, 1.25rem); font-weight: 600; }
+h5 { font-size: clamp(1rem, 1rem + 0.4vw, 1rem); font-weight: 600; }
+
 h2, h3, h4, h5 { margin-top: 1.6em; }
 
 .img-inline {
