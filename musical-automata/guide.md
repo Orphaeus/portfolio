@@ -1,6 +1,6 @@
 ---
 layout: page-with-toc
-title: Musical Automata Engine Guide (UNDER CONSTRUCTION)
+title: Musical Automata Engine Guide
 ---
 
 ## Welcome
@@ -11,25 +11,47 @@ Welcome to the guide for my musical automata engine! For a quick overview, read 
 (See [How It Works](#how-it-works) for explanations of what all these terms mean!)
 ### Bottom Control Panel
 Along the bottom of the screen are several buttons. From left to right:
-- **Reset** - Reloads the currently selected automaton, erasing all modifications and activating the starting pitches.
-- **Clear** - Deactivates all cells and pauses generation.
-- **Start/Stop** - Starts or stops generation.
-- **Save Automaton...** - Opens a file explorer to allow the user to save the current automaton configuration to memory.
-- **Load Automaton...** - Opens a file explorer to allow the user to load an automaton from memory (either an included example file or one that the user has saved previously)
+- **"Reset"** - Reloads the currently selected automaton, erasing all modifications and activating the starting pitches.
+- **"Clear"** - Deactivates all cells and pauses generation.
+- **"Start/Stop"** - Starts or stops generation.
+- **"Save Automaton..."** - Opens a file explorer to allow the user to save the current automaton configuration to memory.
+- **"Load Automaton..."** - Opens a file explorer to allow the user to load an automaton from memory (either an included example file or one that the user has saved previously)
 
 Above the row of buttons, across the width of the screen, is the **status indicator**, which will read either "STOPPED" or "RUNNING" according to the state of the automaton.
 
-Above the status indicator, to the far right of the screen, is the **Toggle debug** button. This activates a debug overlay which displays many different [kinds of information](#detailed-debug-display) about the automaton's state.
+Above the status indicator, to the far right of the screen, is the **"Toggle debug"** button. This activates a debug overlay which displays many different [kinds of information](#detailed-debug-display) about the automaton's state.
 
 ### Edit Menus
-By right-clicking anywhere in the automaton, you can open a context menu that can contain two options: **Edit graph...** and **Edit layer...**. You must click within the bounds of the graph to see the former, and you must click within the bounds of a layer to see the latter.
+By right-clicking anywhere in the automaton, you can open a context menu that can contain two options: **"Edit graph..."** and **"Edit layer..."**. You must click within the bounds of the graph to see the former, and you must click within the bounds of a layer to see the latter.
 #### Edit Graph
-This opens the graph editing menu which exposes many of the settings that control generation for the automaton, specifically at the graph level.
+This opens the graph editing menu which exposes many of the settings that control generation for the automaton, specifically at the graph level. They are divided into three sections: "General", "Pitch Selection", and "Duration Selection".
 
-Under construction
+##### General
+- `Graph.General.Tonic` - The pitch class to base [series](#series) calculations on (ignored if `Graph.General.Series_type == "Chromatic"`)
+- `Graph.General.Series_type` - The kind of [series](#series) (very similar to a scale) the graph should use
+- `Graph.General.Spacing` - The visual spacing between layers
+- `Graph.General.Layers` - Settings for each layer in the graph
+
+##### Pitch Selection
+- `Graph.Pitch_Selection.Cost.Budget` - How many activation points may be spent over the course of a cycle
+- `Graph.Pitch_Selection.Cost.Base_non-series_cost` - How many activation points it costs to activate a cell whose pitch is not included in the graph's series
+- `Graph.Pitch_Selection.CostRegister_cost_scalars` - Cost multiplier applied to layers based on their [`Register`](#register) setting
+- `Graph.Pitch_Selection.Weight.Series_bonus` - The bonus weight given to cells whose pitches are included in the graph's series
+- `Graph.Pitch_Selection.Weight.Stepwise_motion_bias` - The bonus [weight](#weight) given to cells that are closer to the currently active cell (encourages stepwise motion instead of skipwise motion)
+- `Graph.Pitch_Selection.Weight.Resolution_bonus` - Extra bonus weight given to cells within two half steps of the currently active cell (encourages voice-leading within a series, e.g., ti -> do, fa -> mi)
+- `Graph.Pitch_Selection.Weight.Non-series_resolution_scalar` - Multiplier applied to the resolution bonus if the currently active pitch is not in the graph's series (encourages resolution to in-series pitches) (Note: as implemented, this may not behave as intended)
+
+##### Duration Selection
+- `Graph.Duration_Selection.Register_duration_biases` - Whether each layer is biased more toward shorter or longer [durations](#duration-selection)
+- `Graph.Duration_Selection.Duration_bias_strength` - How strongly the duration bias affects duration selection
 
 #### Edit Layer
-Under construction
+This opens the layer editing menu which exposes the rest of the settings that control generation for the automaton, specifically at the layer level.
+- `Layer.Register` - What [register](#register) this layer is labeled as
+- `Layer.Ambitus` - The range of pitches included in this layer. Defined by a starting and ending pitch.
+- `Layer.Starting_pitch` - Which pitch will be active when the automaton is first loaded
+- `Layer.Oscillator` - Which oscillator/voice/instrument this layer uses to play its pitches
+- `Layer.Spacing` - The visual spacing between cells
 
 ---
 ## Background
@@ -164,7 +186,7 @@ Each layer varies its volume individually, but they are loosely coupled to a mas
 - Adjust visual horizontal spacing between cells
 
 ### Graph options
-- Choose a tonic (ignored if `series_type=="none"`)
+- Choose a tonic (ignored if `Graph.General.Series_type == "Chromatic"`)
 - Choose a series type (e.g. Ionian, pentatonic, octatonic, etc.)
 - Control pitch selection by setting the point cost to activate a pitch outside the series and a total point budget for the whole graph
 	- Cost can be scaled per-register
