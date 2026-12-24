@@ -5,7 +5,7 @@ permalink: /learnings
 ---
 This page contains a non-exhaustive list of projects I have embarked on over the years and the most important things I learned from them. Few are finished, but my focus has always been on advancing my knowledge of the tools and techniques required to build the things I get excited about. One of the things I enjoy most about working on personal projects with no deadlines is the freedom to really dig in to a concept and follow rabbit holes wherever they lead me, rather than having to settle for the minimum effective understanding needed to make a feature work. I feel this has made my long-term growth much more robust and thorough, but it's also just more fun!
 
-Within each category, the projects are listed in rough descending chronological order.
+The projects in most categories are listed in rough descending chronological order.
 
 ---
 ## Godot
@@ -27,7 +27,9 @@ I've been reading a lot about MUDs ([Multi-User Dungeons/Dimensions](https://en.
 - Dialogic (Godot plugin)
 
 ### Player's Notebook
-I play a lot of D&D, and I much prefer electronic character sheets to paper ones (they can calculate and track things for you as well as provide faster access to reference material), but I really miss the ability to just quickly scribble notes or draw on them. I have a Galaxy Tab S8+ with an S Pen, so I started making an electronic sheet that I can just grab a pen and draw on.
+![An image of a fantasy map with some hand-drawn notes on it. A bar of tabs along the top hints at the ability to change what is displayed in the pictured application.](assets/images/learnings/players_notebook_demo.png)
+
+I play a lot of D&D, and I much prefer electronic character sheets to paper ones (they can calculate and track things for you as well as provide faster access to reference material), but I really miss the ability to just quickly scribble notes or draw on them. I have a Galaxy Tab S8+ with an S Pen, so I started making an electronic sheet that I can just grab a pen and draw on. I also began working on the ability to display images and pages besides just the character sheet for organizational purposes.
 #### Built-in reference functionality
 - Large-scale JSON parsing
 	- Recursive search
@@ -51,6 +53,8 @@ I play a lot of D&D, and I much prefer electronic character sheets to paper ones
 - Scene inheritance
 
 ### Chess
+![A screenshot of a Godot debug window in which a chess application is running. It is early in the game. A black knight on f6 is selected, and its legal moves are highlighted, including the capture of a white pawn on e4.](assets/images/learnings/chess-demo.png)
+
 Sometime in 2023 I decided to write a chess application in Godot, including both an interface and an engine to play against (how hard could it be?). Not going in totally alone, I used [Sebastian Lague's chess Programming Adventure](https://www.youtube.com/watch?v=U4ogK0MIzqk){:target="_blank"} as a sort of tutorial, though this was still tricky because he works in Unity/C#. Sebastian is amazing, I highly recommend his channel.
 - Bitwise operations, bitmasks, binary flags, bitboards
 - Forsyth-Edwards Notation
@@ -69,9 +73,12 @@ A few of my projects are simply playgrounds with no specific goal that I return 
 - Interacting with shaders from within GDScript
 
 ### Minesweeper
+![A small screenshot of a custom minesweeper implementation running in Godot's debug editor. Some code is visible in the background outside the game window.](assets/images/learnings/minesweeper-demo.png)
+
 Just a straightforward, bare-bones implementation of Minesweeper in Godot. Not a solver, just an interface for playing the game. On a revisit, it would be good to prevent the generation of boards that are impossible to solve, though I'm pretty sure that's an extremely rare occurrence.
 - Lots of practice with simple 2D grid/array calculations
 - Good practice separating view/controller elements from model elements
+- Sprite sheet design in Aseprite
 
 ### Conway's Game of Life
 An oldie but a goodie. I'd written an implementation in Scratch many years ago, and I wanted to do it better. This one definitely *is* better, but I'm sure there's still a lot of optimization that could be done on the update algorithm.
@@ -107,6 +114,8 @@ Under construction
 ## Python
 
 ### Bouncer
+![A screenshot of an automated message in a Discord server. The message informs new members of the steps they need to take to be verified and gain full access to the server.](assets/images/learnings/bouncer-demo.png)
+
 When starting my Master of Science in Data Science in fall 2020, I was frustrated with the lack of human interaction in the 100% online program, so I started a Discord server for students to form community. That server is still going strong, with over 1100 members now! The bot I wrote, affectionately called "Bouncer", is an integral part of keeping it orderly (it helps enforce nickname standards and channel access).
 - [discord.py](https://github.com/Rapptz/discord.py){:target="_blank"}, a Discord API wrapper written in Python
 - Python decorators
