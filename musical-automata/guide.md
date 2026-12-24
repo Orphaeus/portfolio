@@ -15,7 +15,7 @@ Along the bottom of the screen are several buttons. From left to right:
 - **"Clear"** - Deactivates all cells and pauses generation.
 - **"Start/Stop"** - Starts or stops generation.
 - **"Save Automaton..."** - Opens a file explorer to allow the user to save the current automaton configuration to memory.
-- **"Load Automaton..."** - Opens a file explorer to allow the user to load an automaton from memory (either an included example file or one that the user has saved previously)
+- **"Load Automaton..."** - Opens a file explorer to allow the user to load an automaton from memory (either an included [example file](#example-automata) or one that the user has saved previously)
 
 Above the row of buttons, across the width of the screen, is the **status indicator**, which will read either "STOPPED" or "RUNNING" according to the state of the automaton.
 
@@ -27,31 +27,34 @@ By right-clicking anywhere in the automaton, you can open a context menu that ca
 This opens the graph editing menu which exposes many of the settings that control generation for the automaton, specifically at the graph level. They are divided into three sections: "General", "Pitch Selection", and "Duration Selection".
 
 ##### General
-- `Graph.General.Tonic` - The pitch class to base [series](#series) calculations on (ignored if `Graph.General.Series_type == "Chromatic"`)
-- `Graph.General.Series_type` - The kind of [series](#series) (very similar to a scale) the graph should use
-- `Graph.General.Spacing` - The visual spacing between layers
-- `Graph.General.Layers` - Settings for each layer in the graph
+- `Tonic` - The pitch class to base [series](#series) calculations on (ignored if `Series_type == "Chromatic"`)
+- `Series_type` - The kind of [series](#series) (very similar to a scale) the graph should use
+- `Spacing` - The visual spacing between layers
+- `Layers` - Settings for each layer in the graph
 
 ##### Pitch Selection
-- `Graph.Pitch_Selection.Cost.Budget` - How many activation points may be spent over the course of a cycle
-- `Graph.Pitch_Selection.Cost.Base_non-series_cost` - How many activation points it costs to activate a cell whose pitch is not included in the graph's series
-- `Graph.Pitch_Selection.CostRegister_cost_scalars` - Cost multiplier applied to layers based on their [`Register`](#register) setting
-- `Graph.Pitch_Selection.Weight.Series_bonus` - The bonus weight given to cells whose pitches are included in the graph's series
-- `Graph.Pitch_Selection.Weight.Stepwise_motion_bias` - The bonus [weight](#weight) given to cells that are closer to the currently active cell (encourages stepwise motion instead of skipwise motion)
-- `Graph.Pitch_Selection.Weight.Resolution_bonus` - Extra bonus weight given to cells within two half steps of the currently active cell (encourages voice-leading within a series, e.g., ti -> do, fa -> mi)
-- `Graph.Pitch_Selection.Weight.Non-series_resolution_scalar` - Multiplier applied to the resolution bonus if the currently active pitch is not in the graph's series (encourages resolution to in-series pitches) (Note: as implemented, this may not behave as intended)
+- `Cost.Budget` - How many activation points may be spent over the course of a cycle
+- `Cost.Base_non-series_cost` - How many activation points it costs to activate a cell whose pitch is not included in the graph's series
+- `Cost.Register_cost_scalars` - Cost multiplier applied to layers based on their [`Register`](#register) setting
+- `Weight.Series_bonus` - The bonus weight given to cells whose pitches are included in the graph's series
+- `Weight.Stepwise_motion_bias` - The bonus [weight](#weight) given to cells that are closer to the currently active cell (encourages stepwise motion instead of skipwise motion)
+- `Weight.Resolution_bonus` - Extra bonus weight given to cells within two half steps of the currently active cell (encourages voice-leading within a series, e.g., ti -> do, fa -> mi)
+- `Weight.Non-series_resolution_scalar` - Multiplier applied to the resolution bonus if the currently active pitch is not in the graph's series (encourages resolution to in-series pitches) (Note: as implemented, this may not behave as intended)
 
 ##### Duration Selection
-- `Graph.Duration_Selection.Register_duration_biases` - Whether each layer is biased more toward shorter or longer [durations](#duration-selection)
-- `Graph.Duration_Selection.Duration_bias_strength` - How strongly the duration bias affects duration selection
+- `Register_duration_biases` - Whether each layer is biased more toward shorter or longer [durations](#duration-selection)
+- `Duration_bias_strength` - How strongly the duration bias affects duration selection
 
 #### Edit Layer
 This opens the layer editing menu which exposes the rest of the settings that control generation for the automaton, specifically at the layer level.
-- `Layer.Register` - What [register](#register) this layer is labeled as
-- `Layer.Ambitus` - The range of pitches included in this layer. Defined by a starting and ending pitch.
-- `Layer.Starting_pitch` - Which pitch will be active when the automaton is first loaded
-- `Layer.Oscillator` - Which oscillator/voice/instrument this layer uses to play its pitches
-- `Layer.Spacing` - The visual spacing between cells
+- `Register` - What [register](#register) this layer is labeled as
+- `Ambitus` - The range of pitches included in this layer. Defined by a starting and ending pitch.
+- `Starting_pitch` - Which pitch will be active when the automaton is first loaded
+- `Oscillator` - Which oscillator/voice/instrument this layer uses to play its pitches
+- `Spacing` - The visual spacing between cells
+
+### Example Automata
+Several example automata are included to demonstrate the various capabilities of the engine. They can be accessed via the **"Load Automaton..."** button. If you modify an example and wish to revert to the original, simply press **"Reset"**.
 
 ---
 ## Background
